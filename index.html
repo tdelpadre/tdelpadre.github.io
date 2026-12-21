@@ -54,6 +54,9 @@
     line-height: 1.65;
   }
   section p { margin: 0 0 16px; }
+  section h2 { margin: 32px 0 12px; font-size: 22px; font-weight: 700; }
+  section ul { margin: 0 0 16px; padding-left: 22px; }
+  section li { margin: 0 0 8px; }
   .contact { margin-top: 28px; font-size: 15px; color: #5a6272; }
   footer {
     text-align: center;
@@ -73,9 +76,20 @@
       <img src="tim.jpg" alt="Tim Delpadre in front of a waterfall">
     </figure>
     <section>
-      <p>Hi, I'm Tim Delpadre. I live in Southern California and work in electronics manufacturing at Cooper Microelectronics, where a good part of my day goes to keeping production moving &mdash; parts, orders, repairs, and the paperwork that goes with all of it.</p>
+      <p>Hi, I'm Tim Delpadre. I was born in Paraguay and have lived in the United States since 1986, forty years now. These days I'm in Southern California, working in electronics manufacturing at Cooper Microelectronics, where a good part of my day goes to keeping production moving &mdash; parts, orders, repairs, and the paperwork that goes with all of it.</p>
       <p>Over the years I've built a lot of the tools our team uses, starting with Access databases and more recently a set of small web apps for part requests, the order queue, RMA tracking, and part disposition. I like tools that are simple, do one job well, and don't make anyone's day harder. Lately I've been learning what's possible with newer platforms and AI, and I'm enjoying it more than I expected.</p>
       <p>Outside work, I help my son Danny with his projects, tinker with electronics, repair my own car, and keep an old laptop or two running longer than they probably should. I'm not flashy about any of it. I just like fixing things and making them work a little better.</p>
+      <h2>Tools I've built</h2>
+      <p>Most of these started as Access databases and grew into small web apps my coworkers use every day.</p>
+      <ul>
+        <li><strong>Part Request</strong> &mdash; shows which parts are short for open orders, and how many to buy.</li>
+        <li><strong>Order Queue</strong> &mdash; tracks orders from import through shipping, so nothing gets lost in between.</li>
+        <li><strong>RMA Log</strong> &mdash; handles customer returns and repairs, and prints the report at the end.</li>
+        <li><strong>Part Disposition</strong> &mdash; records reject parts from vendors and what happened to them.</li>
+        <li><strong>BOM Pricer</strong> &mdash; prices a bill of materials live across four distributors and picks the cheapest one that actually has stock.</li>
+        <li><strong>Replay Stock</strong> &mdash; inventory and orders for my son Danny's eBay store, synced from eBay every hour.</li>
+      </ul>
+      <p>None of them are fancy. Each one replaced an Access database that was making somebody's day harder than it needed to be.</p>
       <p class="contact">You can reach me at tdelpadre at gmail dot com.</p>
     </section>
   </main>
